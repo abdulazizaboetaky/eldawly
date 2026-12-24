@@ -70,7 +70,7 @@
       chapters.forEach(function (c, i) {
         var cr = c.getBoundingClientRect();
         var vis = clamp(1 - Math.abs((cr.top + cr.height / 2) - vh / 2) / (vh * 0.9), 0, 1);
-        c.style.opacity = 0.28 + vis * 0.72;
+        c.style.opacity = 0.4 + vis * 0.6;
       });
     }
 
