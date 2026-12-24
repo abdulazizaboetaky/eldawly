@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://abdulazizaboetaky.github.io/eldawly/sitemap.xml
+Disallow: /
