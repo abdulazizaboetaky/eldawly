@@ -368,3 +368,9 @@ body.nav-open .drawer{clip-path:inset(0 0 0 0)}
   .chapter:first-child{padding-block-start:clamp(40px,8vw,64px)}
 }
 section[id],article[id]{scroll-margin-top:calc(var(--head) + 16px)}
+
+/* mobile: keep hero facts clear of the floating WhatsApp button */
+@media (max-width:640px){
+  .hero{padding-bottom:104px}
+  .wa-float{bottom:16px;inset-inline-start:16px}
+}
