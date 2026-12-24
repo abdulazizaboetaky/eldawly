@@ -264,7 +264,7 @@ body.nav-open .drawer{clip-path:inset(0 0 0 0)}
 @media(min-width:800px){.branches{grid-template-columns:1fr 1fr}}
 
 /* ---------- cta / form ---------- */
-.cta{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.cta{background:var(--ink);color:#fff;position:relative;overflow:hidden;padding-block:clamp(56px,7vw,104px)}
 .cta::before{content:"";position:absolute;inset:auto -10% -60% 40%;height:70%;background:radial-gradient(closest-side,rgba(200,16,46,.22),transparent);pointer-events:none}
 .cta__grid{display:grid;gap:clamp(30px,4vw,64px);align-items:start}
 .form{display:grid;gap:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);padding:clamp(20px,3vw,34px)}
@@ -288,6 +288,7 @@ body.nav-open .drawer{clip-path:inset(0 0 0 0)}
 .foot h4{font-family:var(--body);font-size:.76rem;letter-spacing:.2em;color:rgba(255,255,255,.45);font-weight:600;margin-block-end:14px;text-transform:uppercase}
 .foot a:hover{color:#fff}
 .foot ul{display:grid;gap:9px}
+.foot li{white-space:nowrap}
 .foot__bottom{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-block-start:clamp(28px,4vw,48px);padding-block-start:20px;border-top:1px solid rgba(255,255,255,.1);font-size:.8rem;color:rgba(255,255,255,.45)}
 @media(min-width:820px){.foot__grid{grid-template-columns:1.4fr 1fr 1fr 1.1fr}}
 
