@@ -1,6 +1,7 @@
 /* الدولى — motion layer. Vanilla, no dependencies. */
 (function () {
   'use strict';
+  document.documentElement.classList.add('js');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var doc = document.documentElement;
 
@@ -105,6 +106,11 @@
   } else {
     items.forEach(function (el) { el.classList.add('is-in'); });
   }
+  setTimeout(function () {
+    items.forEach(function (el) {
+      if (!el.classList.contains('is-in') && el.getBoundingClientRect().top < window.innerHeight) el.classList.add('is-in');
+    });
+  }, 1500);
 
   /* WhatsApp enquiry form */
   var PHONE = '201010719529';
