@@ -146,17 +146,24 @@ body.nav-open .drawer{clip-path:inset(0 0 0 0)}
 .hero__scroll i{display:block;width:1px;height:46px;background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.7));animation:scrollLine 2.2s var(--ease) infinite}
 @keyframes scrollLine{0%{transform:scaleY(.2);transform-origin:top}60%{transform:scaleY(1);transform-origin:top}61%{transform-origin:bottom}100%{transform:scaleY(.2);transform-origin:bottom}}
 @media(min-width:900px){.hero__scroll{display:flex}}
+@media(max-width:620px){
+  .hero__facts{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;font-size:.78rem}
+  .hero__facts>div:first-child{grid-column:1/-1}
+  .hero__facts b{font-size:.86rem}
+}
 
-/* entrance */
+/* entrance — keyframes so it runs even if JS is slow */
 .rise{display:block;overflow:hidden}
-.rise>span{display:block;transform:translateY(112%);transition:transform 1.05s var(--ease)}
-.is-loaded .rise>span{transform:translateY(0)}
-.is-loaded .rise:nth-child(2)>span{transition-delay:.09s}
-.is-loaded .rise:nth-child(3)>span{transition-delay:.18s}
-.fade-up{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.is-loaded .fade-up{opacity:1;transform:none}
-.is-loaded .fade-up:nth-of-type(2){transition-delay:.14s}
-.is-loaded .fade-up:nth-of-type(3){transition-delay:.26s}
+.rise>span{display:block;animation:riseIn 1.05s var(--ease) both}
+.rise:nth-child(2)>span{animation-delay:.1s}
+.rise:nth-child(3)>span{animation-delay:.2s}
+@keyframes riseIn{from{transform:translateY(112%)}to{transform:translateY(0)}}
+.fade-up{animation:fadeUp .95s var(--ease) both}
+.fade-up:nth-of-type(2){animation-delay:.16s}
+.fade-up:nth-of-type(3){animation-delay:.28s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero__bg img{animation:heroIn 1.8s var(--ease) both}
+@keyframes heroIn{from{transform:scale(1.18)}to{transform:scale(1.12)}}
 
 /* ---------- marquee strip ---------- */
 .strip{background:var(--navy);color:#fff;border-block:1px solid rgba(255,255,255,.1);overflow:hidden;direction:ltr}
