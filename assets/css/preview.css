@@ -126,7 +126,7 @@ p{margin:0}
 .step{padding-block-end:clamp(18px,2.4vw,26px);border-block-end:1px solid var(--hair);opacity:.45;transition:opacity .6s var(--ease)}
 .step:last-child{border-block-end:0}
 .step.is-on{opacity:1}
-.step__n{font-family:var(--sans);font-size:.72rem;letter-spacing:.2em;color:var(--red);display:block;margin-block-end:12px;font-weight:500}
+.step__n{font-family:var(--sans);font-size:.8rem;letter-spacing:.18em;color:var(--red);display:block;margin-block-end:10px;font-weight:500;font-variant-numeric:tabular-nums}
 .step h3{font-size:clamp(1.15rem,1.6vw,1.4rem);margin-block-end:8px}
 .step p{color:var(--ink-2);font-size:.92rem;max-width:38ch}
 
