@@ -12,9 +12,11 @@
   /* header + progress */
   var head = document.querySelector('.head');
   var bar = document.querySelector('.progress');
+  var fab = document.querySelector('.fab');
   function onScrollChrome() {
     var y = window.scrollY || doc.scrollTop;
     if (head) head.classList.toggle('is-solid', y > 30);
+    if (fab) fab.classList.toggle('is-on', y > 520);
     if (bar) {
       var h = doc.scrollHeight - window.innerHeight;
       bar.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
